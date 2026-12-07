@@ -1,5 +1,5 @@
 {
-  "content_sha256": "eb300d83422d692854d9ae5df0b97323cc0040f192f14b4d5e29dcd3b78e3c35",
+  "content_sha256": "044834c34ee125340558d4c8444b79e74282aca9ef1ef34d8b47d92ad968afa7",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,17 +44,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "698db5bdb940bbaf5b94f5435216729df41a7a221f00241160b41396dfaf1fe5",
+      "sha256": "865fca373edd738043b6fa8eaa702176073a8c700dd1c1b3fa0cc84646ab746b",
       "source_blob": null
     },
     {
-      "bytes": 8381,
+      "bytes": 8148,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "e53c82566fe5ddb0f7fb098f69c9b836462b2e196d9e5181ce497bbfbcdee7d9",
-      "source_blob": "083fb12f58eedd408d65de5e494ef36e38e9027b"
+      "sha256": "791e2140c685f69f226754ee81a84c4b743277145dbf7f5f8b9b8eb5ab84ac7a",
+      "source_blob": "4ff40cbe2ebb87bdd140a9cdb9de748776a51f15"
     },
     {
       "bytes": 4250,
@@ -165,22 +165,22 @@
       "source_blob": "66714671417f5852c266bcc96ba648e6e25e334e"
     },
     {
-      "bytes": 321739,
+      "bytes": 321653,
       "mode": "100644",
       "path": "sym5_griffiths_exceptional.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "f2a1f4caebf35ea4291a744dd41342b0438f86410d34a59dc4821e9d569098b1",
-      "source_blob": "b7e4a5bf638c113afc5fe52a5a9dc227ec304082"
+      "sha256": "cbff362221db1136f025a6e1fca547e79b6612e6b3bef01b5630c0706d1face4",
+      "source_blob": "939d0d4caa2895a3b58026697605124d8af7a812"
     },
     {
-      "bytes": 21930,
+      "bytes": 21676,
       "mode": "100644",
       "path": "sym5_griffiths_exceptional.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "a76db85435bca17a7c08b24ca1cf1d458ede09f2b609131eb6978a26f0fc41aa",
-      "source_blob": "ac53b44319e7cad532758d026de8579682c84f98"
+      "sha256": "814f761248c6448e80fe82601433d545c848a202628711384ddf7fb56ff3975b",
+      "source_blob": "f2bd9a3d91a9d6ac18fd847a1beb8f64b7fc6391"
     },
     {
       "bytes": 28862,
